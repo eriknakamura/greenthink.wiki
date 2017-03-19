@@ -1,4 +1,4 @@
-greenThink is a collaborative project.
+greenThink is a collaborative project. 
 
 Core team:
 Erik Nakamura
@@ -6,6 +6,7 @@ Paul Miller-Schmidt
 
 # Getting Started With git
 
-Get to know git and eclipse with this tutorial: https://www.youtube.com/watch?v=cdsMIX9gB94
+Get to know git and eclipse with this [tutorial](https://www.youtube.com/watch?v=cdsMIX9gB94)
+
 Walk yourself through the whole thing, make a few commits and push them. I would also recommend saving your GitHub password in Eclipse so you don't have to enter it every time you push something.
 
