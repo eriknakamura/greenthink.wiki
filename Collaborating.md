@@ -3,6 +3,7 @@ greenThink is a collaborative project.
 Core team:
 Erik Nakamura
 Paul Miller-Schmidt
+Henry Heffan
 
 # Getting Started With git
 
